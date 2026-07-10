@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E8456B'/%3E%3Cpath d='M32 14a13 13 0 0 0-13 13v8a13 13 0 0 0 9 12.4V52h8v-4.6A13 13 0 0 0 45 35v-8a13 13 0 0 0-13-13zm0 6a7 7 0 0 1 7 7v8a7 7 0 1 1-14 0v-8a7 7 0 0 1 7-7z' fill='%23FFF6EE'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="icon" type="image/webp" href="logos/cc-logo_headphones.webp" />
 </head>
 <body>
 
@@ -17,10 +17,8 @@
   <header class="nav" id="top">
     <div class="nav__inner">
       <a class="nav__logo" href="#top" aria-label="CompanionCast home">
-        <span class="nav__logo-mark" aria-hidden="true">
-          <svg viewBox="0 0 64 64" width="28" height="28"><circle cx="32" cy="32" r="30" fill="currentColor" opacity=".12"/><path d="M32 14a13 13 0 0 0-13 13v8a13 13 0 0 0 9 12.4V52h8v-4.6A13 13 0 0 0 45 35v-8a13 13 0 0 0-13-13zm0 6a7 7 0 0 1 7 7v8a7 7 0 1 1-14 0v-8a7 7 0 0 1 7-7z" fill="currentColor"/></svg>
-        </span>
-        Companion<em>Cast</em>
+        <img class="nav__logo-icon" src="logos/cc-logo_headphones.webp" alt="" width="44" height="34" />
+        <img class="nav__logo-word" src="logos/CompanionCastBG.png" alt="CompanionCast" width="139" height="17" />
       </a>
       <nav class="nav__links" id="navLinks">
         <a href="#shows">Shows</a>
@@ -37,14 +35,16 @@
 
   <main>
 
-    <!-- ===== Hero ===== -->
+    <!-- ===== Hero + stats (blobs drift behind both) ===== -->
+    <div class="hero-wrap">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__blob hero__blob--1"></div>
+      <div class="hero__blob hero__blob--2"></div>
+      <div class="hero__blob hero__blob--3"></div>
+    </div>
     <section class="hero">
-      <div class="hero__bg" aria-hidden="true">
-        <div class="hero__blob hero__blob--1"></div>
-        <div class="hero__blob hero__blob--2"></div>
-        <div class="hero__blob hero__blob--3"></div>
-      </div>
       <div class="hero__inner">
+        <img class="hero__logo reveal" src="logos/cc-logo_headphones.webp" alt="" width="125" height="96" />
         <p class="eyebrow reveal">A podcast network designed for women</p>
         <h1 class="hero__title reveal">
           We bring strategic brands into the <em>conversations</em> that matter.
@@ -85,6 +85,7 @@
         </div>
       </div>
     </section>
+    </div><!-- /hero-wrap -->
 
     <!-- ===== Shows ===== -->
     <section class="shows" id="shows">
@@ -220,7 +221,7 @@
       <div class="team">
         <div class="team__grid">
           <div class="team-card reveal">
-            <div class="team-card__avatar" data-initials="TB"></div>
+            <div class="team-card__avatar" data-initials="TB"><img src="headshots/tom-butera.jpg" alt="Tom Butera" loading="lazy" onerror="this.remove()" /></div>
             <h4>Tom Butera</h4>
             <p class="team-card__role">Co-Founder</p>
             <p>
@@ -230,7 +231,7 @@
             </p>
           </div>
           <div class="team-card reveal">
-            <div class="team-card__avatar" data-initials="CN"></div>
+            <div class="team-card__avatar" data-initials="CN"><img src="headshots/cori-neuhaus.jpeg" alt="Cori Neuhaus" loading="lazy" onerror="this.remove()" /></div>
             <h4>Cori Neuhaus</h4>
             <p class="team-card__role">Co-Founder</p>
             <p>
@@ -239,7 +240,7 @@
             </p>
           </div>
           <div class="team-card reveal">
-            <div class="team-card__avatar" data-initials="AB"></div>
+            <div class="team-card__avatar" data-initials="AB"><img src="headshots/anthony-butera.webp" alt="Anthony Butera" loading="lazy" onerror="this.remove()" /></div>
             <h4>Anthony Butera</h4>
             <p class="team-card__role">Head of Operations</p>
             <p>
@@ -261,23 +262,23 @@
         <div class="testimonials__track" id="testimonialTrack">
           <blockquote class="t-card">
             <p>"They bring unmatched enthusiasm, hustle, and communication, always working to create opportunities that truly benefit both advertisers and hosts."</p>
-            <footer><span class="t-card__avatar" data-initials="AP"></span>Amy Phillips <small>Drama Darling</small></footer>
+            <footer><span class="t-card__avatar" data-initials="AP"><img src="headshots/amy-phillips.webp" alt="" loading="lazy" onerror="this.remove()" /></span>Amy Phillips <small>Drama Darling</small></footer>
           </blockquote>
           <blockquote class="t-card">
             <p>"Working with CompanionCast has been a real game changer for us! We had worked with other podcast networks before and felt they did not understand our audience."</p>
-            <footer><span class="t-card__avatar" data-initials="PH"></span>Patrick Hickey</footer>
+            <footer><span class="t-card__avatar" data-initials="PH"><img src="headshots/patrick-hickey.jpeg" alt="" loading="lazy" onerror="this.remove()" /></span>Patrick Hickey</footer>
           </blockquote>
           <blockquote class="t-card">
             <p>"We always have ads which are perfectly matched to our show (but more importantly, WE ALWAYS HAVE ADS) and they are incredibly responsive to questions or concerns."</p>
-            <footer><span class="t-card__avatar" data-initials="SW"></span>Stefanie Wilder-Taylor <small>For Crying Out Loud</small></footer>
+            <footer><span class="t-card__avatar" data-initials="SW"><img src="headshots/stefanie-wilder-taylor.webp" alt="" loading="lazy" onerror="this.remove()" /></span>Stefanie Wilder-Taylor <small>For Crying Out Loud</small></footer>
           </blockquote>
           <blockquote class="t-card">
             <p>"Working with CompanionCast and Cori and Tom has been incredible. I have loved all of my partnerships, communication has been incredible and I feel very heard and taken care of!"</p>
-            <footer><span class="t-card__avatar" data-initials="DB"></span>Dana Bowling <small>Daily Dose of Dana</small></footer>
+            <footer><span class="t-card__avatar" data-initials="DB"><img src="headshots/dana-bowling.webp" alt="" loading="lazy" onerror="this.remove()" /></span>Dana Bowling <small>Daily Dose of Dana</small></footer>
           </blockquote>
           <blockquote class="t-card">
             <p>"Tom and Cori are hands on and give our show their personal attention and that has made all the difference. They listen to every request, no matter how big or small!"</p>
-            <footer><span class="t-card__avatar" data-initials="MG"></span>Mary Payne Gilbert</footer>
+            <footer><span class="t-card__avatar" data-initials="MG"><img src="headshots/mary-payne-gilbert.webp" alt="" loading="lazy" onerror="this.remove()" /></span>Mary Payne Gilbert</footer>
           </blockquote>
         </div>
         <div class="testimonials__controls">
@@ -321,6 +322,7 @@
   <!-- ===== Footer ===== -->
   <footer class="footer">
     <div class="footer__inner">
+      <img class="footer__icon" src="logos/cc-logo_headphones.webp" alt="" width="60" height="46" />
       <a class="nav__logo nav__logo--footer" href="#top">
         Companion<em>Cast</em>
       </a>
@@ -336,6 +338,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
